@@ -176,7 +176,7 @@
         </div>
         <h3 class="ideas-title">A few ideas to find gratitude in your life</h3>
         <div id="ideas" class="ideas"></div>
-        <p class="result-foot">These are invitations, not instructions. Keep what feels true, skip what doesn’t, or ask for a fresh handful. The points reflect how accessible these prompts felt today; they do not measure your character or overall gratitude.</p>
+        <p class="result-foot">These are invitations, not instructions. Keep what feels true, skip what doesn’t, or ask for a fresh handful. The points do not measure your character or overall gratitude.</p>
         <div class="button-row">
           <button id="shuffle" class="primary" type="button">Give me another handful <span aria-hidden="true">↻</span></button>
           <button id="restart" class="secondary" type="button">Start over</button>
@@ -244,7 +244,7 @@
         ]
       },
       {
-        min: 16, max: 20, title: "Gratitude at its finest", emoji: "🦃",
+        min: 16, max: 20, title: "Gratitude at its finest", emoji: "✨",
         description: "You’ve got being grateful down. Here are a few suggestions to celebrate the everyday luxuries that make life that much better.",
         ideas: [
           "Finding an extra fry at the bottom of the bag or a $20 bill you forgot in a purse or gym bag you haven’t used in a while feels like a little surprise from past-you. Little miracles happen every day.",
@@ -314,7 +314,7 @@
       document.querySelector("#result-emoji").textContent = currentLevel.emoji;
       document.querySelector("#result-title").textContent = currentLevel.title;
       document.querySelector("#result-description").textContent = currentLevel.description;
-      document.querySelector("#score-pill").textContent = `${total} points · prompt style only`;
+      document.querySelector("#score-pill").textContent = `${total} points`;
       lastIdeas = [];
       selectIdeas(currentLevel.ideas);
       showScreen("result");
